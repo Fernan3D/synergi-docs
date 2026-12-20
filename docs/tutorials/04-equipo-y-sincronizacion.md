@@ -1,0 +1,59 @@
+# Tutorial 4 — Equipo y sincronización
+
+**Tiempo estimado:** 15 minutos  
+**Requisitos:** Dos PCs en la misma red o reachability P2P según configuración del administrador.
+
+---
+
+## Roles
+
+- **Administrador central:** creó o asumió el proyecto; gestiona invitaciones y permisos.
+- **Segundo al mando:** respaldo si el central no está disponible.
+- **Miembro:** acceso según permisos (crear tareas, editar solo las propias, etc.).
+
+[imagen]
+
+---
+
+## Compartir (administrador central)
+
+1. Abre el proyecto en tu PC.
+2. Pulsa el **engranaje** (opciones del proyecto).
+3. Sección **Compartir / invitación**: sigue los pasos para exponer la carpeta del proyecto e invitar.
+
+[imagen]
+
+4. Las **solicitudes de acceso** pendientes aparecen en el panel de compartir y en la tarjeta del proyecto en Inicio (contador).
+
+---
+
+## Unirse (otro PC)
+
+1. En **Inicio**, botón **Unirme** (esquina inferior del área central).
+2. Indica la carpeta o datos que te pasó el administrador.
+3. Espera aprobación si aplica.
+4. Al conectar, el estado en la tarjeta pasa a **Sincronizado** cuando el ciclo termina.
+
+[imagen]
+
+---
+
+## Archivos adjuntos
+
+Si faltan archivos en este PC, la tarjeta de Inicio puede mostrar **archivos pendientes** con porcentaje de descarga. El tablero ya puede estar al día mientras se completan copias grandes.
+
+[imagen]
+
+---
+
+## Salir del proyecto
+
+Desde opciones de compartir: **Salir del proyecto** (no borra el proyecto en el PC del central).
+
+[imagen]
+
+---
+
+## Siguiente paso
+
+→ [Tutorial 5 — Subtareas y dependencias](./05-subtareas-y-dependencias.md)
