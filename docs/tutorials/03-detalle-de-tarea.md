@@ -1,6 +1,6 @@
 # Tutorial 3 — Detalle de tarea
 
-**Tiempo estimado:** 10 minutos  
+**Tiempo estimado:** 12 minutos  
 
 ---
 
@@ -8,6 +8,7 @@
 
 - **Un clic** en una tarjeta: panel de detalle a la derecha.
 - Desde **Lista**: clic en la fila.
+- Un aviso de la campana o de Windows abre el detalle ampliado.
 
 [imagen]
 
@@ -21,8 +22,16 @@
 | Descripción | Texto libre; admite formato según editor |
 | Etapa | Columna Kanban actual |
 | Asignación | Persona responsable |
-| Prioridad | Ninguna / baja / media / alta |
-| Disciplina | Arte, programación, QA… (según proyecto) |
+| Seguidores | Quienes reciben avisos de esta tarea |
+| Prioridad | Ninguna / baja / media / alta / urgente |
+| Disciplina | Lista del proyecto; puedes escribir una propia |
+| Fecha de inicio | Comienzo; el roadmap la usa para la barra |
+| Fecha límite | Vencimiento; el calendario pinta este día |
+| Hora de entrega | Recordatorio a esa hora, no solo al día |
+| Repetir | Cada día, cada semana, días concretos o fechas concretas |
+| Hito | Planificación en el roadmap |
+
+La fecha límite no puede ser anterior a la de inicio.
 
 [imagen]
 
@@ -45,9 +54,18 @@ Campo con buscador: elige herramientas del catálogo del proyecto o crea una nue
 
 ---
 
+## Campos personalizados
+
+Si el proyecto tiene campos propios (texto o número), aparecen en el detalle. Esos valores entran en la búsqueda, en los filtros y en el orden de la lista.
+
+[imagen]
+
+---
+
 ## Comentarios y archivos
 
 - Escribe **comentarios** en la actividad de la tarea.
+- `@nombre` menciona a alguien del equipo.
 - **Adjuntar archivo** copia el fichero al almacenamiento del proyecto (en proyectos compartidos puede sincronizarse después).
 
 [imagen]
@@ -61,6 +79,8 @@ En el pie del detalle (según permisos):
 - **Archivar** — oculta del tablero activo; restaurable.
 - **Duplicar** — copia con historial limpio.
 - **Eliminar** — borrado con confirmación.
+
+Al completar una tarea que se repite, nace la siguiente con la fecha desplazada.
 
 [imagen]
 

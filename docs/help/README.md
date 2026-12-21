@@ -12,14 +12,20 @@ Desde **Inicio** creas proyectos, abres los guardados o te unes a un proyecto co
 
 | Acción | Qué hace |
 |--------|----------|
-| **Nuevo proyecto** | Nombre + plantilla de flujo (Kanban, bugs, videojuegos, etc.) |
+| **Nuevo proyecto** | Nombre, carpeta de datos y plantilla de flujo |
 | **Proyectos guardados** | Tarjetas locales o compartidos en los que ya participas |
 | **Archivados** | Proyectos archivados; puedes restaurarlos |
-| **Unirme** | Abre el panel para unirte con carpeta o invitación del administrador |
+| **Unirme** | Entras a un proyecto compartido; puedes elegir la carpeta de datos |
 
 [imagen]
 
-En la barra lateral: **Novedades**, **Ayuda**, **Tutoriales** y **Opciones** (perfil, tema, idioma, densidad del tablero).
+En la barra lateral: **Novedades**, **Ayuda**, **Tutoriales** y **Opciones** (perfil, tema, idioma, formato de fecha, inicio del día, avisos de escritorio y sonido).
+
+### Carpeta de datos
+
+Al crear o unirte a un proyecto puedes elegir en qué carpeta se guardan adjuntos, documentos y copias. Si no eliges ninguna, se usa la carpeta por defecto de Synergi.
+
+En un proyecto ya creado, el panel de Inicio permite **mover los datos a otra carpeta**.
 
 ---
 
@@ -32,18 +38,33 @@ Dentro de un proyecto cambias de vista con el menú superior o el teclado:
 | `1` | Tablero (Kanban) |
 | `2` | Lista |
 | `3` | Roadmap (hitos) |
-| `4` | Calendario (vencimientos) |
+| `4` | Calendario |
 | `5` | Documentación del proyecto |
+
+`Ctrl+K` abre la paleta para buscar una tarea, cambiar de vista o lanzar una acción.
 
 [imagen]
 
 **Tablero:** columnas según la plantilla del proyecto; arrastra tarjetas o usa **Mover a…**.
 
-**Lista:** tabla con filtros; selección múltiple para mover etapa, asignar, prioridad o archivar en lote.
+**Lista:** tabla con filtros. El botón **Columnas** muestra u oculta campos. Selección múltiple para mover etapa, asignar, prioridad o archivar en lote.
 
-**Roadmap:** hitos en carriles; en cada hito se muestra el progreso de las tareas vinculadas.
+**Roadmap:** hitos en carriles. Las barras usan la **fecha de inicio** y la **fecha límite**. En cada hito se muestra el progreso de las tareas vinculadas.
 
-**Calendario:** tareas con fecha de vencimiento según los filtros activos.
+**Calendario:** pinta cada tarea en su **fecha límite** (o en la de inicio si no hay límite). Hay vista **Mes** y **Semana**. **Ir a hoy** vuelve al mes o a la semana actual. **Agenda hoy** abre solo las tareas de hoy, sin mover el calendario.
+
+---
+
+## Calendario
+
+- Clic en un día: agenda con las 24 horas en tramos de 2 horas. El día empieza a la hora configurada en Opciones (por defecto, 6:00).
+- Clic en un tramo horario: crea una tarea a esa hora.
+- Arrastra una tarea a otro día, a otra hora o a **Sin fecha**.
+- Las tareas sin fecha aparecen bajo el mes o la semana.
+- Una línea roja marca la hora actual en la vista semana y en la agenda del día.
+- Las repeticiones (cada día, cada semana, días concretos o fechas concretas) se ven más tenues que las tareas reales.
+
+La fecha límite no puede ser anterior a la de inicio.
 
 ---
 
@@ -54,9 +75,17 @@ Dentro de un proyecto cambias de vista con el menú superior o el teclado:
 - **`C`**: nueva tarea en Backlog (en tablero).
 - **`Esc`**: cierra selección o detalle.
 
-En el detalle puedes editar título, descripción, etapa, asignación, prioridad, checklist, imágenes, documentación adjunta, herramienta/software, subtareas, dependencias y comentarios.
+En el detalle puedes editar título, descripción, etapa, asignación, seguidores, prioridad, disciplina, fechas, repetición, campos personalizados, checklist, imágenes, documentación adjunta, herramienta/software, subtareas, dependencias y comentarios.
+
+La **disciplina** es una lista (diseño, arte, código…) y admite valores propios del proyecto. Los **hitos** funcionan igual.
 
 [imagen]
+
+### Seguidores, menciones y campos
+
+- **Seguir** una tarea: recibes avisos de su actividad.
+- En comentarios, `@nombre` menciona a alguien del equipo.
+- El administrador puede definir **campos personalizados** (texto o número). Sirven en la búsqueda, en filtros y en el orden.
 
 ### Subtareas y épicas
 
@@ -80,8 +109,11 @@ En el detalle puedes editar título, descripción, etapa, asignación, prioridad
 
 ## Filtros y bandeja
 
-- Barra lateral de filtros guardados y vista **Triage** (criterios de bandeja de entrada).
+- Barra lateral de filtros guardados y vista **Triage**.
+- **+ Filtro** incluye fecha: caducadas, hoy, esta semana o sin fecha.
+- En resumen del proyecto, **Caducadas** lista las tareas vencidas.
 - Opción para **incluir subtareas** en los resultados.
+- La búsqueda mira título y el resto de campos, incluidos los personalizados.
 
 [imagen]
 
@@ -107,7 +139,7 @@ Solo existe en tu PC hasta que lo compartes como **administrador central**.
 | **Segundo al mando** | Puede asumir si falta el central |
 | **Miembro** | Según permisos: crear/editar solo lo propio o asignado |
 
-En **Opciones del proyecto** (engranaje dentro del tablero): compartir, exportar/importar, archivar proyecto.
+En **Opciones del proyecto** (engranaje dentro del tablero): compartir, campos personalizados, exportar/importar, archivar proyecto.
 
 Estado en la tarjeta de Inicio: sincronizado, pendiente, sin conexión con el central, progreso de archivos.
 
@@ -115,7 +147,13 @@ Estado en la tarjeta de Inicio: sincronizado, pendiente, sin conexión con el ce
 
 ## Avisos
 
-La campana muestra asignaciones nuevas y avisos por vencimiento próximo o vencido.
+La campana muestra asignaciones, menciones, actividad de tareas que sigues y vencimientos. El contador de no leídos es rojo. Cada aviso se puede borrar.
+
+Si la ventana no tiene el foco, Windows puede mostrar un aviso de escritorio (icono de Synergi). Solo llega si la tarea está asignada a ti o la sigues. En **Opciones** puedes desactivar esos avisos o cambiar el sonido; al elegir un sonido, se reproduce una prueba.
+
+Un clic en el aviso de escritorio abre el proyecto y el detalle de la tarea, también desde Inicio.
+
+Si cambias la hora de una tarea ya avisada, el recordatorio puede volver a salir cuando corresponda.
 
 [imagen]
 
@@ -128,6 +166,7 @@ La campana muestra asignaciones nuevas y avisos por vencimiento próximo o venci
 | `C` | Nueva tarea (Backlog) |
 | `Esc` | Deseleccionar / cerrar |
 | `1`–`5` | Cambiar vista |
+| `Ctrl+K` | Buscar tarea, vista o acción |
 
 ---
 

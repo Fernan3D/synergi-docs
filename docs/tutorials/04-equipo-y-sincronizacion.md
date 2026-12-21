@@ -31,8 +31,9 @@
 
 1. En **Inicio**, botón **Unirme** (esquina inferior del área central).
 2. Indica la carpeta o datos que te pasó el administrador.
-3. Espera aprobación si aplica.
-4. Al conectar, el estado en la tarjeta pasa a **Sincronizado** cuando el ciclo termina.
+3. Elige la **carpeta de datos** de este PC, o deja la predeterminada.
+4. Espera aprobación si aplica.
+5. Al conectar, el estado en la tarjeta pasa a **Sincronizado** cuando el ciclo termina.
 
 [imagen]
 

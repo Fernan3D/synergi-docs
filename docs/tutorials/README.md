@@ -10,7 +10,7 @@ La app de **Inicio → Tutoriales** enlaza a estos archivos en GitHub.
 |---|------|--------|
 | 1 | Crear tu primer proyecto | [01-crear-proyecto.md](./01-crear-proyecto.md) |
 | 2 | Tablero, lista, roadmap y calendario | [02-tablero-y-vistas.md](./02-tablero-y-vistas.md) |
-| 3 | Detalle de tarea | [03-detalle-de-tarea.md](./03-detalle-de-tarea.md) |
+| 3 | Detalle de tarea, fechas, repetición y avisos | [03-detalle-de-tarea.md](./03-detalle-de-tarea.md) |
 | 4 | Equipo y sincronización | [04-equipo-y-sincronizacion.md](./04-equipo-y-sincronizacion.md) |
 | 5 | Subtareas y dependencias | [05-subtareas-y-dependencias.md](./05-subtareas-y-dependencias.md) |
 

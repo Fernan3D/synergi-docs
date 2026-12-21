@@ -1,6 +1,6 @@
 # Tutorial 2 — Tablero, lista, roadmap y calendario
 
-**Tiempo estimado:** 8 minutos  
+**Tiempo estimado:** 12 minutos  
 **Requisitos:** Tener al menos un proyecto con unas pocas tareas.
 
 ---
@@ -26,9 +26,10 @@ Las columnas vienen de la plantilla del proyecto. El administrador puede ajustar
 ## Vista Lista (`2`)
 
 1. Cambia a **Lista** en el menú o pulsa `2`.
-2. Ordena por columna, prioridad, asignación, etc.
-3. Activa filtros en la barra lateral.
-4. Marca varias filas → barra de acciones en lote (mover, asignar, prioridad, archivar).
+2. Pulsa **Columnas** para mostrar u ocultar etapa, disciplina, prioridad, hito, fechas y campos personalizados.
+3. Ordena por columna, prioridad, asignación, fecha o un campo personalizado.
+4. Activa filtros en la barra lateral. **+ Filtro** incluye caducadas, hoy, esta semana y sin fecha.
+5. Marca varias filas → barra de acciones en lote (mover, asignar, prioridad, archivar).
 
 [imagen]
 
@@ -37,8 +38,9 @@ Las columnas vienen de la plantilla del proyecto. El administrador puede ajustar
 ## Vista Roadmap (`3`)
 
 1. Crea **hitos** (milestones) en el roadmap.
-2. Asigna tareas a un hito desde el detalle (planificación).
-3. Cada carril muestra **progreso** según tareas completadas del hito.
+2. Asigna tareas a un hito desde el detalle.
+3. Pon **fecha de inicio** y **fecha límite**: la barra cubre ese tramo. La límite no puede ser anterior al inicio.
+4. Cada carril muestra **progreso** según tareas completadas del hito.
 
 [imagen]
 
@@ -46,9 +48,12 @@ Las columnas vienen de la plantilla del proyecto. El administrador puede ajustar
 
 ## Vista Calendario (`4`)
 
-1. Asigna **fecha de vencimiento** en el detalle de la tarea.
-2. Abre **Calendario** (`4`): verás las tareas por día según filtros activos.
-3. Navega mes anterior / siguiente con los controles del calendario.
+1. Asigna **fecha límite** (y hora, si hace falta) en el detalle. El calendario pinta la tarea en ese día.
+2. Alterna **Mes** y **Semana**. En semana, las tareas se colocan a la altura de su hora y una línea roja marca ahora.
+3. **Ir a hoy** vuelve al mes o a la semana actual. **Agenda hoy** abre solo las tareas de hoy.
+4. Clic en un día: agenda por horas. Clic en un tramo: nueva tarea a esa hora. Clic fuera cierra la agenda.
+5. Arrastra una tarea a otro día, a otra hora o a **Sin fecha** (debajo del calendario).
+6. Si pasas de Mes a Semana, verás la semana actual cuando estás en el mes de hoy; si no, la primera semana del mes que mirabas.
 
 [imagen]
 
@@ -56,7 +61,7 @@ Las columnas vienen de la plantilla del proyecto. El administrador puede ajustar
 
 ## Documentación del proyecto (`5`)
 
-Vista para archivos y notas del proyecto (según permisos de tu rol).
+Vista para archivos y notas del proyecto (según permisos de tu rol). El clic derecho abre acciones de esa ventana (abrir, editar tipo, eliminar).
 
 [imagen]
 
