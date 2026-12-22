@@ -1,7 +1,9 @@
 # Tutorial 4 — Equipo y sincronización
 
+**Idioma:** Español · [English](../en/04-equipo-y-sincronizacion.md) · [Português](../pt/04-equipo-y-sincronizacion.md) · [Français](../fr/04-equipo-y-sincronizacion.md) · [Deutsch](../de/04-equipo-y-sincronizacion.md) · [Italiano](../it/04-equipo-y-sincronizacion.md) · [日本語](../ja/04-equipo-y-sincronizacion.md) · [中文](../zh/04-equipo-y-sincronizacion.md)
+
 **Tiempo estimado:** 15 minutos  
-**Requisitos:** Dos PCs en la misma red o reachability P2P según configuración del administrador.
+**Requisitos:** Dos PCs en la misma red o alcance P2P según configuración del administrador.
 
 ---
 
@@ -18,8 +20,8 @@
 ## Compartir (administrador central)
 
 1. Abre el proyecto en tu PC.
-2. Pulsa el **engranaje** (opciones del proyecto).
-3. Sección **Compartir / invitación**: sigue los pasos para exponer la carpeta del proyecto e invitar.
+2. Pulsa **Compartir** en la barra superior, o el **engranaje** de opciones del proyecto.
+3. Sección **Compartir / invitación**: sigue los pasos para invitar.
 
 [imagen]
 
@@ -29,7 +31,7 @@
 
 ## Unirse (otro PC)
 
-1. En **Inicio**, botón **Unirme** (esquina inferior del área central).
+1. En **Inicio**, botón **Unirme**.
 2. Indica la carpeta o datos que te pasó el administrador.
 3. Elige la **carpeta de datos** de este PC, o deja la predeterminada.
 4. Espera aprobación si aplica.

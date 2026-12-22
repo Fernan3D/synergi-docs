@@ -1,5 +1,7 @@
 # Tutorial 2 — Tablero, lista, roadmap y calendario
 
+**Idioma:** Español · [English](../en/02-tablero-y-vistas.md) · [Português](../pt/02-tablero-y-vistas.md) · [Français](../fr/02-tablero-y-vistas.md) · [Deutsch](../de/02-tablero-y-vistas.md) · [Italiano](../it/02-tablero-y-vistas.md) · [日本語](../ja/02-tablero-y-vistas.md) · [中文](../zh/02-tablero-y-vistas.md)
+
 **Tiempo estimado:** 12 minutos  
 **Requisitos:** Tener al menos un proyecto con unas pocas tareas.
 
@@ -12,12 +14,13 @@
 - **Arrastrar** una tarjeta a otra columna.
 - Menú de la tarjeta → **Mover a…** → elegir etapa.
 - Con teclado: selecciona tarjeta y usa las acciones accesibles del menú contextual.
+- `Ctrl+Z` deshace el último movimiento o cambio de tarea en el tablero.
 
 [imagen]
 
 ### Columnas y plantilla
 
-Las columnas vienen de la plantilla del proyecto. El administrador puede ajustarlas en **Opciones del proyecto** si tiene permiso.
+Las columnas vienen de la plantilla del proyecto. El administrador puede ajustarlas en **Opciones del proyecto** si tiene permiso. Ahí también está la **densidad** de las tarjetas de ese proyecto.
 
 [imagen]
 
@@ -52,7 +55,7 @@ Las columnas vienen de la plantilla del proyecto. El administrador puede ajustar
 2. Alterna **Mes** y **Semana**. En semana, las tareas se colocan a la altura de su hora y una línea roja marca ahora.
 3. **Ir a hoy** vuelve al mes o a la semana actual. **Agenda hoy** abre solo las tareas de hoy.
 4. Clic en un día: agenda por horas. Clic en un tramo: nueva tarea a esa hora. Clic fuera cierra la agenda.
-5. Arrastra una tarea a otro día, a otra hora o a **Sin fecha** (debajo del calendario).
+5. Arrastra una tarea a otro día, a otra hora o a **Sin fecha** (lista debajo del calendario).
 6. Si pasas de Mes a Semana, verás la semana actual cuando estás en el mes de hoy; si no, la primera semana del mes que mirabas.
 
 [imagen]

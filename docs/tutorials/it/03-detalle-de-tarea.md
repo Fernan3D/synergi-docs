@@ -1,0 +1,93 @@
+# Tutorial 3 — Dettaglio attività
+
+**Lingua:** [Español](../es/03-detalle-de-tarea.md) · [English](../en/03-detalle-de-tarea.md) · [Português](../pt/03-detalle-de-tarea.md) · [Français](../fr/03-detalle-de-tarea.md) · [Deutsch](../de/03-detalle-de-tarea.md) · Italiano · [日本語](../ja/03-detalle-de-tarea.md) · [中文](../zh/03-detalle-de-tarea.md)
+
+**Tempo stimato:** 12 minuti  
+
+---
+
+## Aprire il dettaglio
+
+- **Un clic** su una scheda: pannello dettaglio a destra.
+- Da **Elenco**: clic sulla riga.
+- Un avviso della campana o di Windows apre il dettaglio ingrandito.
+
+[imagen]
+
+---
+
+## Contenuto di base
+
+| Campo | Uso |
+|-------|-----|
+| Titolo | Nome visibile sulla scheda |
+| Descrizione | Testo libero; formato secondo l’editor |
+| Fase | Colonna Kanban attuale |
+| Assegnazione | Persona responsabile |
+| Follower | Chi riceve avvisi di questa attività |
+| Priorità | Nessuna / bassa / media / alta / urgente |
+| Disciplina | Elenco del progetto; puoi scriverne una tua |
+| Data di inizio | Inizio; la roadmap la usa per la barra |
+| Data di scadenza | Scadenza; il calendario dipinge questo giorno |
+| Ora di consegna | Promemoria a quell’ora, non solo nel giorno |
+| Ripeti | Ogni giorno, ogni settimana, giorni precisi o date precise |
+| Traguardo | Pianificazione sulla roadmap |
+
+La data di scadenza non può precedere la data di inizio.
+
+[imagen]
+
+---
+
+## Checklist e immagini
+
+- Aggiungi voci di **checklist** e spuntale al completamento.
+- **Aggiungi immagine** nella descrizione o negli allegati secondo l’UI del dettaglio.
+
+[imagen]
+
+---
+
+## Strumento / software
+
+Campo con ricerca: scegli strumenti dal catalogo del progetto o creane uno nuovo per quel progetto (ad esempio motore, DCC, gestore asset).
+
+[imagen]
+
+---
+
+## Campi personalizzati
+
+Se il progetto ha campi propri (testo o numero), appaiono nel dettaglio. Quei valori entrano in ricerca, filtri e ordinamento dell’elenco.
+
+[imagen]
+
+---
+
+## Commenti e file
+
+- Scrivi **commenti** nell’attività dell’attività.
+- `@nome` menziona qualcuno del team.
+- **Allega file** copia il file nello storage del progetto (nei progetti condivisi può sincronizzarsi dopo).
+
+[imagen]
+
+---
+
+## Archivia, duplica, elimina
+
+In fondo al dettaglio (secondo i permessi):
+
+- **Archivia** — nasconde dalla bacheca attiva; ripristinabile.
+- **Duplica** — copia con cronologia pulita.
+- **Elimina** — cancellazione con conferma.
+
+Quando completi un’attività che si ripete, nasce la successiva con la data spostata.
+
+[imagen]
+
+---
+
+## Passo successivo
+
+→ [Tutorial 4 — Team e sincronizzazione](./04-equipo-y-sincronizacion.md)

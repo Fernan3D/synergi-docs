@@ -1,5 +1,7 @@
 # Tutorial 3 — Detalle de tarea
 
+**Idioma:** Español · [English](../en/03-detalle-de-tarea.md) · [Português](../pt/03-detalle-de-tarea.md) · [Français](../fr/03-detalle-de-tarea.md) · [Deutsch](../de/03-detalle-de-tarea.md) · [Italiano](../it/03-detalle-de-tarea.md) · [日本語](../ja/03-detalle-de-tarea.md) · [中文](../zh/03-detalle-de-tarea.md)
+
 **Tiempo estimado:** 12 minutos  
 
 ---

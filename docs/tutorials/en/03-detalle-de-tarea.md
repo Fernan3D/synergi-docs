@@ -1,0 +1,93 @@
+# Tutorial 3 — Task detail
+
+**Language:** [Español](../es/03-detalle-de-tarea.md) · English · [Português](../pt/03-detalle-de-tarea.md) · [Français](../fr/03-detalle-de-tarea.md) · [Deutsch](../de/03-detalle-de-tarea.md) · [Italiano](../it/03-detalle-de-tarea.md) · [日本語](../ja/03-detalle-de-tarea.md) · [中文](../zh/03-detalle-de-tarea.md)
+
+**Estimated time:** 12 minutes  
+
+---
+
+## Open the detail
+
+- **One click** on a card: detail panel on the right.
+- From **List**: click the row.
+- A bell or Windows notification opens the expanded detail.
+
+[imagen]
+
+---
+
+## Basic fields
+
+| Field | Use |
+|-------|-----|
+| Title | Name shown on the card |
+| Description | Free text; formatting depends on the editor |
+| Stage | Current Kanban column |
+| Assignee | Person responsible |
+| Watchers | People who get notifications for this task |
+| Priority | None / low / medium / high / urgent |
+| Discipline | Project list; you can type your own |
+| Start date | Beginning; the roadmap uses it for the bar |
+| Due date | Deadline; the calendar paints this day |
+| Due time | Reminder at that hour, not only on the day |
+| Repeat | Daily, weekly, specific weekdays, or specific dates |
+| Milestone | Planning on the roadmap |
+
+The due date cannot be earlier than the start date.
+
+[imagen]
+
+---
+
+## Checklist and images
+
+- Add **checklist** items and tick them when done.
+- **Add image** in the description or attachments, depending on the detail UI.
+
+[imagen]
+
+---
+
+## Tool / software
+
+Searchable field: pick tools from the project catalog or create a new one for that project (for example engine, DCC, asset manager).
+
+[imagen]
+
+---
+
+## Custom fields
+
+If the project has its own fields (text or number), they appear in the detail. Those values are included in search, filters, and list sort.
+
+[imagen]
+
+---
+
+## Comments and files
+
+- Write **comments** in the task activity.
+- `@name` mentions a teammate.
+- **Attach file** copies the file into project storage (on shared projects it may sync later).
+
+[imagen]
+
+---
+
+## Archive, duplicate, delete
+
+At the foot of the detail (depending on permissions):
+
+- **Archive** — hides from the active board; can be restored.
+- **Duplicate** — copy with a clean history.
+- **Delete** — removal with confirmation.
+
+When you complete a repeating task, the next one is created with the date shifted.
+
+[imagen]
+
+---
+
+## Next step
+
+→ [Tutorial 4 — Team and sync](./04-equipo-y-sincronizacion.md)

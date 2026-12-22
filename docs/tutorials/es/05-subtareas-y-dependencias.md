@@ -1,5 +1,7 @@
 # Tutorial 5 — Subtareas y dependencias
 
+**Idioma:** Español · [English](../en/05-subtareas-y-dependencias.md) · [Português](../pt/05-subtareas-y-dependencias.md) · [Français](../fr/05-subtareas-y-dependencias.md) · [Deutsch](../de/05-subtareas-y-dependencias.md) · [Italiano](../it/05-subtareas-y-dependencias.md) · [日本語](../ja/05-subtareas-y-dependencias.md) · [中文](../zh/05-subtareas-y-dependencias.md)
+
 **Tiempo estimado:** 8 minutos  
 
 ---
@@ -7,7 +9,7 @@
 ## Subtareas
 
 1. Abre una tarea padre en el detalle.
-2. Sección **Subtareas** → **Añadir subtask**.
+2. Sección **Subtareas** → **Añadir subtarea**.
 3. Se crea una tarea hija en la misma etapa por defecto; ábrela desde el enlace en la lista.
 4. El padre muestra progreso **hechas / total**.
 
@@ -59,4 +61,4 @@ En filtros guardados puedes marcar **Incluir subtareas** para que las hijas apar
 
 ## Volver al índice
 
-→ [Índice de tutoriales](./README.md) · [Ayuda](../help/README.md)
+→ [Índice de tutoriales](./README.md) · [Ayuda](../../help/es/README.md)
