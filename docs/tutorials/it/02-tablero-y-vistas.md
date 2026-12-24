@@ -33,6 +33,7 @@ Le colonne arrivano dal modello del progetto. L’amministratore può modificarl
 3. Ordina per colonna, priorità, assegnazione, data o campo personalizzato.
 4. Attiva i filtri nella barra laterale. **+ Filtro** include scadute, oggi, questa settimana e senza data.
 5. Seleziona più righe → barra azioni in blocco (sposta, assegna, priorità, archivia).
+6. Un clic sulla riga apre il dettaglio; un altro clic lo massimizza. Clic fuori o `Esc` chiude la vista massimizzata; `Esc` di nuovo chiude il dettaglio.
 
 [imagen]
 
@@ -54,7 +55,7 @@ Le colonne arrivano dal modello del progetto. L’amministratore può modificarl
 1. Imposta **data di scadenza** (e ora, se serve) nel dettaglio. Il calendario dipinge l’attività in quel giorno.
 2. Alterna **Mese** e **Settimana**. In settimana le attività stanno all’altezza della loro ora e una linea rossa segna adesso.
 3. **Vai a oggi** torna al mese o alla settimana corrente. **Agenda di oggi** apre solo le attività di oggi.
-4. Clic su un giorno: agenda oraria. Clic su una fascia: nuova attività a quell’ora. Clic fuori chiude l’agenda.
+4. Clic su un giorno: agenda oraria. Clic su una fascia: nuova attività a quell’ora. Clic su un’attività: dettaglio massimizzato. Clic fuori o `Esc` torna all’agenda; `Esc` di nuovo chiude il giorno.
 5. Trascina un’attività su un altro giorno, un’altra ora o **Senza data** (elenco sotto il calendario).
 6. Se passi da Mese a Settimana, vedi la settimana corrente se sei nel mese di oggi; altrimenti la prima settimana del mese che stavi guardando.
 

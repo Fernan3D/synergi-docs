@@ -65,10 +65,12 @@ Im Projekt wechseln Sie die Ansicht über das obere Menü oder die Tastatur:
 
 - Klick auf einen Tag: Agenda mit 24 Stunden in 2-Stunden-Blöcken. Der Tag beginnt zur in Optionen gesetzten Stunde (Standard 6:00).
 - Klick auf einen Zeitblock: neue Aufgabe zu dieser Stunde.
+- Klick auf eine Aufgabe in der Agenda: öffnet das maximierte Detail. Klick außerhalb oder `Esc` kehrt zur Agenda zurück; `Esc` erneut schließt den Tag.
 - Aufgabe auf einen anderen Tag, eine andere Stunde oder **Ohne Datum** ziehen.
 - Aufgaben ohne Datum erscheinen unter Monat oder Woche als Liste.
 - Eine rote Linie markiert die aktuelle Uhrzeit in der Wochenansicht und in der Tagesagenda.
-- Wiederholungen (täglich, wöchentlich, bestimmte Wochentage oder Daten) wirken blasser als echte Aufgaben.
+- Die **Dauer** zeichnet einen Block in der Agenda.
+- Wiederholungen (täglich, wöchentlich, monatlich, bestimmte Wochentage oder Daten, oder eigen) wirken blasser als echte Aufgaben.
 
 Das Fälligkeitsdatum darf nicht vor dem Startdatum liegen.
 
@@ -76,12 +78,14 @@ Das Fälligkeitsdatum darf nicht vor dem Startdatum liegen.
 
 ## Aufgaben
 
-- **Klick** auf eine Karte: Detail rechts öffnen.
-- **Doppelklick** oder zweiter Klick bei offener Karte: maximieren / öffnen je nach Kontext.
+- **Klick** auf eine Karte oder Zeile: Detail rechts öffnen.
+- **Zweiter Klick** auf dieselbe Aufgabe: Detail maximieren. Auf dem Board gilt auch der Doppelklick.
+- Klick in die Mitte, wo keine Aufgabe liegt: schließt das Seitendetail. Filter und Sortierung lassen es offen.
+- In der maximierten Ansicht wechseln `←` `→` die Stufe und `↑` `↓` die Aufgabe.
 - **`C`**: neue Aufgabe in der ersten Stufe.
-- **`Esc`**: Auswahl oder Detail schließen.
+- **`Esc`**: maximierte Ansicht, Detail oder Agenda schließen.
 
-Im Detail bearbeiten Sie Titel, Beschreibung, Stufe, Zuweisung, Beobachter, Priorität, Disziplin, Daten, Wiederholung, eigene Felder, Checkliste, Bilder, angehängte Dokumentation, Werkzeug/Software, Unteraufgaben, Abhängigkeiten und Kommentare.
+Im Detail bearbeiten Sie Titel, Beschreibung, Stufe, Zuweisung, Beobachter, Priorität, Disziplin, Daten, Dauer, Wiederholung, eigene Felder, Checkliste, Bilder, angehängte Dokumentation, Werkzeug/Software, Unteraufgaben, Abhängigkeiten und Kommentare.
 
 **Disziplin** ist eine Liste (Design, Art, Code…) und erlaubt projekt eigene Werte. **Meilensteine** funktionieren gleich.
 
@@ -91,7 +95,7 @@ Im Detail bearbeiten Sie Titel, Beschreibung, Stufe, Zuweisung, Beobachter, Prio
 
 - Eine Aufgabe **beobachten**: Sie erhalten Hinweise zu ihrer Aktivität.
 - In Kommentaren erwähnt `@Name` ein Teammitglied.
-- Die Administration kann **eigene Felder** (Text oder Zahl) festlegen. Sie gelten in Suche, Filtern und Sortierung.
+- Die Administration kann **eigene Felder** (Text oder Zahl) festlegen und bearbeiten. Sie gelten in Suche, Filtern und Sortierung.
 
 ### Unteraufgaben und Epics
 
@@ -145,7 +149,9 @@ Es existiert nur auf Ihrem PC, bis Sie es als **zentrale Administration** teilen
 | **Stellvertretung** | Kann übernehmen, wenn die zentrale Person fehlt |
 | **Mitglied** | Je nach Rechten: nur Eigenes oder Zugewiesenes anlegen/bearbeiten |
 
-Unter **Projektoptionen** (Zahnrad): Teilen, eigene Felder, Dichte, Export/Import, Projekt archivieren.
+Zugriffsanfragen werden unter **Teilen** angenommen oder abgelehnt. **Projekt verlassen** steht in den Eigenschaften (Startpanel und Zahnrad).
+
+Unter **Projektoptionen** (Zahnrad): Teilen, eigene Felder, Dichte, Export/Import, Projekt archivieren oder verlassen.
 
 Status auf der Startkarte: synchronisiert, ausstehend, keine Verbindung zur zentralen Administration, Dateifortschritt.
 
@@ -153,9 +159,9 @@ Status auf der Startkarte: synchronisiert, ausstehend, keine Verbindung zur zent
 
 ## Hinweise
 
-Die Glocke zeigt Zuweisungen, Erwähnungen, Aktivität beobachteter Aufgaben und Fälligkeiten. Der Ungelesen-Zähler ist rot. Jeder Hinweis lässt sich löschen.
+Die Glocke zeigt Zuweisungen, Erwähnungen, Aktivität beobachteter Aufgaben und Fälligkeiten. Der Ungelesen-Zähler ist rot. Jeder Hinweis lässt sich löschen. Das Infobereich-Symbol zeigt einen roten Punkt bei ungelesenen Hinweisen.
 
-Hat das Fenster keinen Fokus, kann Windows einen Desktop-Hinweis zeigen (Synergi-Symbol). Er kommt nur, wenn die Aufgabe Ihnen zugewiesen ist oder Sie sie beobachten. Unter **Optionen** schalten Sie diese Hinweise aus oder ändern den Ton; bei der Wahl spielt eine Probe.
+Hat das Fenster keinen Fokus, kann Windows einen Desktop-Hinweis zeigen (Synergi-Symbol). Er kommt nur, wenn die Aufgabe Ihnen zugewiesen ist oder Sie sie beobachten. Unter **Optionen** schalten Sie diese Hinweise aus, wählen die Typen oder ändern den Ton; bei der Wahl spielt eine Probe.
 
 Ein Klick auf den Desktop-Hinweis öffnet Projekt und Aufgabendetail, auch von Start aus.
 
@@ -170,7 +176,9 @@ Ein Klick auf den Desktop-Hinweis öffnet Projekt und Aufgabendetail, auch von S
 | Taste | Aktion |
 |-------|--------|
 | `C` | Neue Aufgabe (erste Stufe) |
-| `Esc` | Abwählen / schließen |
+| `Esc` | Maximierte Ansicht, Detail oder Agenda schließen |
+| `←` `→` | Maximierte Ansicht: vorherige oder nächste Stufe |
+| `↑` `↓` | Maximierte Ansicht: vorherige oder nächste Aufgabe |
 | `1`–`5` | Ansicht wechseln |
 | `Ctrl+K` | Aufgabe, Ansicht oder Aktion suchen |
 | `Ctrl+Z` | Aufgabenänderung auf dem Board rückgängig |

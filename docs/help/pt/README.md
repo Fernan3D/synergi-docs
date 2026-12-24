@@ -65,10 +65,12 @@ Dentro de um projeto muda de vista com o menu superior ou o teclado:
 
 - Clique num dia: agenda com as 24 horas em intervalos de 2 horas. O dia começa à hora configurada em Opções (por predefinição, 6:00).
 - Clique num intervalo horário: cria uma tarefa a essa hora.
+- Clique numa tarefa da agenda: abre o detalhe maximizado. Clique fora ou `Esc` volta à agenda; `Esc` outra vez fecha o dia.
 - Arraste uma tarefa para outro dia, outra hora ou **Sem data**.
 - As tarefas sem data aparecem sob o mês ou a semana, em lista.
 - Uma linha vermelha marca a hora atual na vista semana e na agenda do dia.
-- As repetições (todos os dias, todas as semanas, dias concretos ou datas concretas) veem-se mais ténues do que as tarefas reais.
+- A **duração** pinta um bloco na agenda.
+- As repetições (todos os dias, todas as semanas, todos os meses, dias ou datas concretas, ou personalizada) veem-se mais ténues do que as tarefas reais.
 
 A data limite não pode ser anterior à de início.
 
@@ -76,12 +78,14 @@ A data limite não pode ser anterior à de início.
 
 ## Tarefas
 
-- **Clique** num cartão: abre o detalhe à direita.
-- **Duplo clique** ou segundo clique com a ficha aberta: maximiza / abre conforme o contexto.
+- **Clique** num cartão ou linha: abre o detalhe à direita.
+- **Segundo clique** na mesma tarefa: maximiza o detalhe. No quadro também vale o duplo clique.
+- Clique no centro, onde não há tarefa: fecha o detalhe lateral. Filtros e organização não o fecham.
+- Na vista maximizada, `←` `→` mudam de etapa e `↑` `↓` de tarefa.
 - **`C`**: nova tarefa na primeira etapa.
-- **`Esc`**: fecha a seleção ou o detalhe.
+- **`Esc`**: fecha maximizada, detalhe ou agenda.
 
-No detalhe pode editar título, descrição, etapa, atribuição, seguidores, prioridade, disciplina, datas, repetição, campos personalizados, checklist, imagens, documentação anexa, ferramenta/software, subtarefas, dependências e comentários.
+No detalhe pode editar título, descrição, etapa, atribuição, seguidores, prioridade, disciplina, datas, duração, repetição, campos personalizados, checklist, imagens, documentação anexa, ferramenta/software, subtarefas, dependências e comentários.
 
 A **disciplina** é uma lista (design, arte, código…) e admite valores próprios do projeto. Os **marcos** funcionam da mesma forma.
 
@@ -91,7 +95,7 @@ A **disciplina** é uma lista (design, arte, código…) e admite valores própr
 
 - **Seguir** uma tarefa: recebe avisos da sua atividade.
 - Nos comentários, `@nome` menciona alguém da equipa.
-- O administrador pode definir **campos personalizados** (texto ou número). Servem na pesquisa, nos filtros e na ordenação.
+- O administrador pode definir e **editar campos personalizados** (texto ou número). Servem na pesquisa, nos filtros e na ordenação.
 
 ### Subtarefas e épicas
 
@@ -145,7 +149,9 @@ Só existe no seu PC até o partilhar como **administrador central**.
 | **Segundo em comando** | Pode assumir se faltar o central |
 | **Membro** | Conforme permissões: criar/editar só o próprio ou o atribuído |
 
-Em **Opções do projeto** (engrenagem): partilhar, campos personalizados, densidade, exportar/importar, arquivar projeto.
+Os pedidos de acesso aceitam-se ou recusam-se em **Partilhar**. **Sair do projeto** está nas propriedades (painel de Início e engrenagem).
+
+Em **Opções do projeto** (engrenagem): partilhar, campos personalizados, densidade, exportar/importar, arquivar ou sair do projeto.
 
 Estado no cartão de Início: sincronizado, pendente, sem ligação ao central, progresso de ficheiros.
 
@@ -153,9 +159,9 @@ Estado no cartão de Início: sincronizado, pendente, sem ligação ao central, 
 
 ## Avisos
 
-A campainha mostra atribuições, menções, atividade de tarefas que segue e vencimentos. O contador de não lidos é vermelho. Cada aviso pode ser apagado.
+A campainha mostra atribuições, menções, atividade de tarefas que segue e vencimentos. O contador de não lidos é vermelho. Cada aviso pode ser apagado. O ícone da bandeja mostra um ponto vermelho se houver avisos por ler.
 
-Se a janela não tiver o foco, o Windows pode mostrar um aviso de ambiente de trabalho (ícone do Synergi). Só chega se a tarefa estiver atribuída a si ou se a seguir. Em **Opções** pode desativar esses avisos ou mudar o som; ao escolher um som, reproduz-se uma prova.
+Se a janela não tiver o foco, o Windows pode mostrar um aviso de ambiente de trabalho (ícone do Synergi). Só chega se a tarefa estiver atribuída a si ou se a seguir. Em **Opções** pode desativar esses avisos, escolher os tipos ou mudar o som; ao escolher um som, reproduz-se uma prova.
 
 Um clique no aviso de ambiente de trabalho abre o projeto e o detalhe da tarefa, também a partir de Início.
 
@@ -170,7 +176,9 @@ Se alterar a hora de uma tarefa já avisada, o lembrete pode voltar a sair quand
 | Tecla | Ação |
 |-------|------|
 | `C` | Nova tarefa (primeira etapa) |
-| `Esc` | Desselecionar / fechar |
+| `Esc` | Fechar maximizada, detalhe ou agenda |
+| `←` `→` | Vista maximizada: etapa anterior ou seguinte |
+| `↑` `↓` | Vista maximizada: tarefa anterior ou seguinte |
 | `1`–`5` | Mudar de vista |
 | `Ctrl+K` | Procurar tarefa, vista ou ação |
 | `Ctrl+Z` | Anular alteração de tarefas no quadro |

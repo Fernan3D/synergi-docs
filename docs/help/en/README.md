@@ -65,10 +65,12 @@ Inside a project you switch views from the top menu or the keyboard:
 
 - Click a day: agenda with 24 hours in 2-hour slots. The day starts at the hour set in Options (default 6:00).
 - Click a time slot: create a task at that hour.
+- Click a task in the agenda: opens the maximized detail. Click outside or `Esc` returns to the agenda; `Esc` again closes the day.
 - Drag a task to another day, another hour, or **No date**.
 - Undated tasks appear under the month or week, as a list.
 - A red line marks the current time in week view and in the day agenda.
-- Repeats (daily, weekly, specific weekdays, or specific dates) look fainter than real tasks.
+- **Duration** paints a block on the agenda.
+- Repeats (daily, weekly, monthly, specific weekdays or dates, or custom) look fainter than real tasks.
 
 The due date cannot be earlier than the start date.
 
@@ -76,12 +78,14 @@ The due date cannot be earlier than the start date.
 
 ## Tasks
 
-- **Click** a card: opens detail on the right.
-- **Double-click**, or a second click with the card open: maximize / open depending on context.
+- **Click** a card or row: opens detail on the right.
+- **Second click** on the same task: maximizes the detail. On the board, double-click also works.
+- Click the center, where there is no task: closes the side detail. Filters and sorting leave it open.
+- In the maximized view, `←` `→` change stage and `↑` `↓` change task.
 - **`C`**: new task in the first stage.
-- **`Esc`**: close selection or detail.
+- **`Esc`**: close maximized view, detail, or day agenda.
 
-In the detail you can edit title, description, stage, assignee, watchers, priority, discipline, dates, repeat, custom fields, checklist, images, attached documentation, tool/software, subtasks, dependencies, and comments.
+In the detail you can edit title, description, stage, assignee, watchers, priority, discipline, dates, duration, repeat, custom fields, checklist, images, attached documentation, tool/software, subtasks, dependencies, and comments.
 
 **Discipline** is a list (design, art, code…) and accepts project-specific values. **Milestones** work the same way.
 
@@ -91,7 +95,7 @@ In the detail you can edit title, description, stage, assignee, watchers, priori
 
 - **Watch** a task: you get notifications about its activity.
 - In comments, `@name` mentions a teammate.
-- The admin can define **custom fields** (text or number). They work in search, filters, and sort.
+- The admin can define and **edit custom fields** (text or number). They work in search, filters, and sort.
 
 ### Subtasks and epics
 
@@ -145,7 +149,9 @@ It exists only on your PC until you share it as **central admin**.
 | **Second in command** | Can take over if the central admin is away |
 | **Member** | According to permissions: create/edit only own or assigned work |
 
-In **Project options** (gear): sharing, custom fields, density, export/import, archive project.
+Join requests are accepted or rejected in **Share**. **Leave project** is in project properties (Home panel and gear).
+
+In **Project options** (gear): sharing, custom fields, density, export/import, archive or leave the project.
 
 Status on the Home card: synced, pending, no connection to the central admin, file progress.
 
@@ -153,9 +159,9 @@ Status on the Home card: synced, pending, no connection to the central admin, fi
 
 ## Notifications
 
-The bell shows assignments, mentions, activity on tasks you watch, and due dates. The unread count is red. Each notification can be deleted.
+The bell shows assignments, mentions, activity on tasks you watch, and due dates. The unread count is red. Each notification can be deleted. The tray icon shows a red dot when there are unread notifications.
 
-If the window is not focused, Windows may show a desktop notification (Synergi icon). It only arrives if the task is assigned to you or you watch it. In **Options** you can turn those notifications off or change the sound; picking a sound plays a preview.
+If the window is not focused, Windows may show a desktop notification (Synergi icon). It only arrives if the task is assigned to you or you watch it. In **Options** you can turn those notifications off, choose the types, or change the sound; picking a sound plays a preview.
 
 A click on the desktop notification opens the project and the task detail, including from Home.
 
@@ -170,7 +176,9 @@ If you change the time of a task that already notified, the reminder can fire ag
 | Key | Action |
 |-----|--------|
 | `C` | New task (first stage) |
-| `Esc` | Deselect / close |
+| `Esc` | Close maximized view, detail, or day agenda |
+| `←` `→` | Maximized view: previous or next stage |
+| `↑` `↓` | Maximized view: previous or next task |
 | `1`–`5` | Switch view |
 | `Ctrl+K` | Find a task, view, or action |
 | `Ctrl+Z` | Undo a board task change |

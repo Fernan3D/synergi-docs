@@ -25,7 +25,7 @@
 
 [imagen]
 
-4. Las **solicitudes de acceso** pendientes aparecen en el panel de compartir y en la tarjeta del proyecto en Inicio (contador).
+4. Las **solicitudes de acceso** pendientes aparecen en el panel de compartir y en la tarjeta del proyecto en Inicio (contador). Ahí se aceptan o rechazan.
 
 ---
 
@@ -51,7 +51,7 @@ Si faltan archivos en este PC, la tarjeta de Inicio puede mostrar **archivos pen
 
 ## Salir del proyecto
 
-Desde opciones de compartir: **Salir del proyecto** (no borra el proyecto en el PC del central).
+En las propiedades del proyecto (panel de Inicio o engranaje): **Salir del proyecto** (no borra el proyecto en el PC del central).
 
 [imagen]
 

@@ -65,10 +65,12 @@ Dentro un progetto cambi vista dal menu in alto o dalla tastiera:
 
 - Clic su un giorno: agenda delle 24 ore a fasce di 2 ore. Il giorno inizia all’ora impostata in Opzioni (predefinito 6:00).
 - Clic su una fascia: crea un’attività a quell’ora.
+- Clic su un’attività dell’agenda: apre il dettaglio massimizzato. Clic fuori o `Esc` torna all’agenda; `Esc` di nuovo chiude il giorno.
 - Trascina un’attività su un altro giorno, un’altra ora o **Senza data**.
 - Le attività senza data appaiono sotto il mese o la settimana, in elenco.
 - Una linea rossa segna l’ora attuale nella vista settimana e nell’agenda del giorno.
-- Le ripetizioni (ogni giorno, ogni settimana, giorni precisi o date precise) sono più tenui delle attività reali.
+- La **durata** dipinge un blocco nell’agenda.
+- Le ripetizioni (ogni giorno, ogni settimana, ogni mese, giorni o date precise, o personalizzata) sono più tenui delle attività reali.
 
 La data di scadenza non può precedere la data di inizio.
 
@@ -76,12 +78,14 @@ La data di scadenza non può precedere la data di inizio.
 
 ## Attività
 
-- **Clic** su una scheda: apre il dettaglio a destra.
-- **Doppio clic** o secondo clic con la scheda aperta: massimizza / apre secondo il contesto.
+- **Clic** su una scheda o riga: apre il dettaglio a destra.
+- **Secondo clic** sulla stessa attività: massimizza il dettaglio. Sulla bacheca vale anche il doppio clic.
+- Clic al centro, dove non c’è attività: chiude il dettaglio laterale. Filtri e ordinamento lo lasciano aperto.
+- Nella vista massimizzata, `←` `→` cambiano fase e `↑` `↓` attività.
 - **`C`**: nuova attività nella prima fase.
-- **`Esc`**: chiude selezione o dettaglio.
+- **`Esc`**: chiude vista massimizzata, dettaglio o agenda.
 
-Nel dettaglio puoi modificare titolo, descrizione, fase, assegnazione, follower, priorità, disciplina, date, ripetizione, campi personalizzati, checklist, immagini, documentazione allegata, strumento/software, sottoattività, dipendenze e commenti.
+Nel dettaglio puoi modificare titolo, descrizione, fase, assegnazione, follower, priorità, disciplina, date, durata, ripetizione, campi personalizzati, checklist, immagini, documentazione allegata, strumento/software, sottoattività, dipendenze e commenti.
 
 La **disciplina** è un elenco (design, arte, codice…) e accetta valori propri del progetto. I **traguardi** funzionano allo stesso modo.
 
@@ -91,7 +95,7 @@ La **disciplina** è un elenco (design, arte, codice…) e accetta valori propri
 
 - **Segui** un’attività: ricevi avvisi sulla sua attività.
 - Nei commenti, `@nome` menziona qualcuno del team.
-- L’amministratore può definire **campi personalizzati** (testo o numero). Servono in ricerca, filtri e ordinamento.
+- L’amministratore può definire e **modificare campi personalizzati** (testo o numero). Servono in ricerca, filtri e ordinamento.
 
 ### Sottoattività ed epic
 
@@ -145,7 +149,9 @@ Esiste solo sul tuo PC finché non lo condividi come **amministratore centrale**
 | **Vice** | Può subentrare se manca il centrale |
 | **Membro** | Secondo i permessi: creare/modificare solo il proprio o l’assegnato |
 
-In **Opzioni progetto** (ingranaggio): condivisione, campi personalizzati, densità, esporta/importa, archivia progetto.
+Le richieste di accesso si accettano o rifiutano in **Condividi**. **Esci dal progetto** è nelle proprietà (pannello Inizio e ingranaggio).
+
+In **Opzioni progetto** (ingranaggio): condivisione, campi personalizzati, densità, esporta/importa, archivia o esci dal progetto.
 
 Stato sulla scheda Inizio: sincronizzato, in attesa, nessuna connessione al centrale, avanzamento file.
 
@@ -153,9 +159,9 @@ Stato sulla scheda Inizio: sincronizzato, in attesa, nessuna connessione al cent
 
 ## Avvisi
 
-La campana mostra assegnazioni, menzioni, attività delle attività che segui e scadenze. Il contatore dei non letti è rosso. Ogni avviso si può eliminare.
+La campana mostra assegnazioni, menzioni, attività delle attività che segui e scadenze. Il contatore dei non letti è rosso. Ogni avviso si può eliminare. L’icona nell’area di notifica mostra un punto rosso se ci sono avvisi non letti.
 
-Se la finestra non ha il focus, Windows può mostrare un avviso desktop (icona Synergi). Arriva solo se l’attività è assegnata a te o la segui. In **Opzioni** puoi disattivare questi avvisi o cambiare il suono; scegliendo un suono parte un’anteprima.
+Se la finestra non ha il focus, Windows può mostrare un avviso desktop (icona Synergi). Arriva solo se l’attività è assegnata a te o la segui. In **Opzioni** puoi disattivare questi avvisi, scegliere i tipi o cambiare il suono; scegliendo un suono parte un’anteprima.
 
 Un clic sull’avviso desktop apre il progetto e il dettaglio dell’attività, anche da Inizio.
 
@@ -170,7 +176,9 @@ Se cambi l’ora di un’attività già avvisata, il promemoria può tornare qua
 | Tasto | Azione |
 |-------|--------|
 | `C` | Nuova attività (prima fase) |
-| `Esc` | Deseleziona / chiudi |
+| `Esc` | Chiudi vista massimizzata, dettaglio o agenda |
+| `←` `→` | Vista massimizzata: fase precedente o successiva |
+| `↑` `↓` | Vista massimizzata: attività precedente o successiva |
 | `1`–`5` | Cambia vista |
 | `Ctrl+K` | Cerca attività, vista o azione |
 | `Ctrl+Z` | Annulla modifica di attività sulla bacheca |

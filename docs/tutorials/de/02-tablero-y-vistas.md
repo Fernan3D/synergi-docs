@@ -33,6 +33,7 @@ Die Spalten kommen aus der Projektvorlage. Die Administration kann sie unter **P
 3. Nach Spalte, Priorität, Zuweisung, Datum oder eigenem Feld sortieren.
 4. Filter in der Seitenleiste einschalten. **+ Filter** umfasst überfällig, heute, diese Woche und ohne Datum.
 5. Mehrere Zeilen markieren → Stapelaktionen (verschieben, zuweisen, Priorität, archivieren).
+6. Ein Klick auf die Zeile öffnet das Detail; ein weiterer Klick maximiert es. Klick außerhalb oder `Esc` schließt die maximierte Ansicht; `Esc` erneut schließt das Detail.
 
 [imagen]
 
@@ -54,7 +55,7 @@ Die Spalten kommen aus der Projektvorlage. Die Administration kann sie unter **P
 1. Im Detail **Fälligkeitsdatum** (und Uhrzeit, falls nötig) setzen. Der Kalender setzt die Aufgabe auf diesen Tag.
 2. Zwischen **Monat** und **Woche** wechseln. In der Woche sitzen Aufgaben auf ihrer Stunde, eine rote Linie markiert jetzt.
 3. **Zu heute** kehrt zum aktuellen Monat oder zur aktuellen Woche zurück. **Agenda heute** öffnet nur die heutigen Aufgaben.
-4. Klick auf einen Tag: Stundenagenda. Klick auf einen Block: neue Aufgabe zu dieser Stunde. Klick außerhalb schließt die Agenda.
+4. Klick auf einen Tag: Stundenagenda. Klick auf einen Block: neue Aufgabe zu dieser Stunde. Klick auf eine Aufgabe: maximiertes Detail. Klick außerhalb oder `Esc` kehrt zur Agenda zurück; `Esc` erneut schließt den Tag.
 5. Aufgabe auf anderen Tag, andere Stunde oder **Ohne Datum** ziehen (Liste unter dem Kalender).
 6. Wechseln Sie von Monat zu Woche, sehen Sie die aktuelle Woche, wenn Sie im heutigen Monat sind; sonst die erste Woche des betrachteten Monats.
 

@@ -25,7 +25,7 @@
 
 [imagen]
 
-4. Os **pedidos de acesso** pendentes aparecem no painel de partilha e no cartão do projeto em Início (contador).
+4. Os **pedidos de acesso** pendentes aparecem no painel de partilha e no cartão do projeto em Início (contador). Aí se aceitam ou recusam.
 
 ---
 
@@ -51,7 +51,7 @@ Se faltarem ficheiros neste PC, o cartão de Início pode mostrar **ficheiros pe
 
 ## Sair do projeto
 
-Nas opções de partilha: **Sair do projeto** (não apaga o projeto no PC do central).
+Nas propriedades do projeto (painel de Início ou engrenagem): **Sair do projeto** (não apaga o projeto no PC do central).
 
 [imagen]
 

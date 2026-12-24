@@ -33,6 +33,7 @@ As colunas vêm do modelo do projeto. O administrador pode ajustá-las em **Opç
 3. Ordene por coluna, prioridade, atribuição, data ou um campo personalizado.
 4. Ative filtros na barra lateral. **+ Filtro** inclui atrasadas, hoje, esta semana e sem data.
 5. Marque várias linhas → barra de ações em lote (mover, atribuir, prioridade, arquivar).
+6. Um clique na linha abre o detalhe; outro clique maximiza. Clique fora ou `Esc` fecha o maximizado; `Esc` outra vez fecha o detalhe.
 
 [imagen]
 
@@ -54,7 +55,7 @@ As colunas vêm do modelo do projeto. O administrador pode ajustá-las em **Opç
 1. Atribua **data limite** (e hora, se for preciso) no detalhe. O calendário pinta a tarefa nesse dia.
 2. Alterne **Mês** e **Semana**. Na semana, as tarefas colocam-se à altura da sua hora e uma linha vermelha marca agora.
 3. **Ir para hoje** volta ao mês ou à semana atual. **Agenda de hoje** abre só as tarefas de hoje.
-4. Clique num dia: agenda por horas. Clique num intervalo: nova tarefa a essa hora. Clique fora fecha a agenda.
+4. Clique num dia: agenda por horas. Clique num intervalo: nova tarefa a essa hora. Clique numa tarefa: detalhe maximizado. Clique fora ou `Esc` volta à agenda; `Esc` outra vez fecha o dia.
 5. Arraste uma tarefa para outro dia, outra hora ou **Sem data** (lista por baixo do calendário).
 6. Se passar de Mês para Semana, verá a semana atual quando estiver no mês de hoje; caso contrário, a primeira semana do mês que estava a ver.
 

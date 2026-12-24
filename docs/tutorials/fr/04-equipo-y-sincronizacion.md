@@ -25,7 +25,7 @@
 
 [imagen]
 
-4. Les **demandes d’accès** en attente apparaissent dans le panneau de partage et sur la carte du projet à l’Accueil (compteur).
+4. Les **demandes d’accès** en attente apparaissent dans le panneau de partage et sur la carte du projet à l’Accueil (compteur). On les accepte ou les refuse là.
 
 ---
 
@@ -51,7 +51,7 @@ S’il manque des fichiers sur ce PC, la carte Accueil peut afficher **fichiers 
 
 ## Quitter le projet
 
-Dans les options de partage : **Quitter le projet** (ne supprime pas le projet sur le PC du central).
+Dans les propriétés du projet (panneau Accueil ou engrenage) : **Quitter le projet** (ne supprime pas le projet sur le PC du central).
 
 [imagen]
 

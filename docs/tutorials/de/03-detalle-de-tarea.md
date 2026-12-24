@@ -9,7 +9,11 @@
 ## Detail öffnen
 
 - **Ein Klick** auf eine Karte: Detailpanel rechts.
-- In der **Liste**: Klick auf die Zeile.
+- **Zweiter Klick** auf dieselbe Aufgabe: Detail maximieren. Auf dem Board gilt auch der Doppelklick.
+- In der **Liste**: ein Klick öffnet das Detail; ein weiterer maximiert es.
+- In der **Tagesagenda**: ein Klick maximiert die Aufgabe.
+- Klick außerhalb oder `Esc` schließt die maximierte Ansicht. Klick in die Mitte ohne Aufgabe, oder `Esc` erneut, schließt das Seitendetail.
+- In der maximierten Ansicht wechseln `←` `→` die Stufe und `↑` `↓` die Aufgabe.
 - Ein Hinweis der Glocke oder von Windows öffnet das vergrößerte Detail.
 
 [imagen]
@@ -30,7 +34,8 @@
 | Startdatum | Beginn; die Roadmap nutzt es für den Balken |
 | Fälligkeitsdatum | Frist; der Kalender setzt diesen Tag |
 | Lieferuhrzeit | Erinnerung zu dieser Stunde, nicht nur am Tag |
-| Wiederholen | Täglich, wöchentlich, bestimmte Wochentage oder Daten |
+| Dauer | Arbeitsblock in der Tagesagenda |
+| Wiederholen | Täglich, wöchentlich, monatlich, bestimmte Wochentage oder Daten, oder eigen |
 | Meilenstein | Planung auf der Roadmap |
 
 Das Fälligkeitsdatum darf nicht vor dem Startdatum liegen.

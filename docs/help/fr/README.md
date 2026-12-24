@@ -65,10 +65,12 @@ Dans un projet vous changez de vue avec le menu du haut ou le clavier :
 
 - Clic sur un jour : agenda des 24 heures par tranches de 2 heures. La journée commence à l’heure réglée dans Options (par défaut 6:00).
 - Clic sur une tranche : crée une tâche à cette heure.
+- Clic sur une tâche de l’agenda : ouvre le détail agrandi. Clic à l’extérieur ou `Esc` revient à l’agenda ; `Esc` encore ferme le jour.
 - Glissez une tâche vers un autre jour, une autre heure ou **Sans date**.
 - Les tâches sans date apparaissent sous le mois ou la semaine, en liste.
 - Une ligne rouge marque l’heure actuelle en vue semaine et dans l’agenda du jour.
-- Les répétitions (chaque jour, chaque semaine, jours précis ou dates précises) sont plus pâles que les tâches réelles.
+- La **durée** peint un bloc dans l’agenda.
+- Les répétitions (chaque jour, chaque semaine, chaque mois, jours ou dates précises, ou personnalisée) sont plus pâles que les tâches réelles.
 
 La date limite ne peut pas précéder la date de début.
 
@@ -76,12 +78,14 @@ La date limite ne peut pas précéder la date de début.
 
 ## Tâches
 
-- **Clic** sur une carte : ouvre le détail à droite.
-- **Double-clic** ou second clic avec la fiche ouverte : agrandit / ouvre selon le contexte.
+- **Clic** sur une carte ou une ligne : ouvre le détail à droite.
+- **Second clic** sur la même tâche : agrandit le détail. Sur le tableau, le double-clic fonctionne aussi.
+- Clic au centre, là où il n’y a pas de tâche : ferme le détail latéral. Filtres et tri le laissent ouvert.
+- En vue agrandie, `←` `→` changent d’étape et `↑` `↓` de tâche.
 - **`C`** : nouvelle tâche dans la première étape.
-- **`Esc`** : ferme la sélection ou le détail.
+- **`Esc`** : ferme la vue agrandie, le détail ou l’agenda.
 
-Dans le détail vous pouvez modifier titre, description, étape, assignation, suiveurs, priorité, discipline, dates, répétition, champs personnalisés, checklist, images, documentation jointe, outil/logiciel, sous-tâches, dépendances et commentaires.
+Dans le détail vous pouvez modifier titre, description, étape, assignation, suiveurs, priorité, discipline, dates, durée, répétition, champs personnalisés, checklist, images, documentation jointe, outil/logiciel, sous-tâches, dépendances et commentaires.
 
 La **discipline** est une liste (design, art, code…) et accepte des valeurs propres au projet. Les **jalons** fonctionnent de même.
 
@@ -91,7 +95,7 @@ La **discipline** est une liste (design, art, code…) et accepte des valeurs pr
 
 - **Suivre** une tâche : vous recevez les notifications de son activité.
 - Dans les commentaires, `@nom` mentionne un membre de l’équipe.
-- L’administrateur peut définir des **champs personnalisés** (texte ou nombre). Ils servent à la recherche, aux filtres et au tri.
+- L’administrateur peut définir et **modifier des champs personnalisés** (texte ou nombre). Ils servent à la recherche, aux filtres et au tri.
 
 ### Sous-tâches et epics
 
@@ -145,7 +149,9 @@ Il n’existe que sur votre PC jusqu’à ce que vous le partagiez en tant qu’
 | **Second** | Peut prendre le relais si le central est absent |
 | **Membre** | Selon les permissions : créer/modifier seulement le sien ou l’assigné |
 
-Dans **Options du projet** (engrenage) : partage, champs personnalisés, densité, export/import, archiver le projet.
+Les demandes d’accès s’acceptent ou se refusent dans **Partager**. **Quitter le projet** est dans les propriétés (panneau Accueil et engrenage).
+
+Dans **Options du projet** (engrenage) : partage, champs personnalisés, densité, export/import, archiver ou quitter le projet.
 
 État sur la carte Accueil : synchronisé, en attente, pas de connexion au central, progression des fichiers.
 
@@ -153,9 +159,9 @@ Dans **Options du projet** (engrenage) : partage, champs personnalisés, densit�
 
 ## Notifications
 
-La cloche montre assignations, mentions, activité des tâches que vous suivez et échéances. Le compteur de non lus est rouge. Chaque notification peut être supprimée.
+La cloche montre assignations, mentions, activité des tâches que vous suivez et échéances. Le compteur de non lus est rouge. Chaque notification peut être supprimée. L’icône de la zone de notification montre un point rouge s’il reste des notifications non lues.
 
-Si la fenêtre n’a pas le focus, Windows peut afficher une notification bureau (icône Synergi). Elle n’arrive que si la tâche vous est assignée ou si vous la suivez. Dans **Options** vous pouvez désactiver ces notifications ou changer le son ; le choix d’un son joue un aperçu.
+Si la fenêtre n’a pas le focus, Windows peut afficher une notification bureau (icône Synergi). Elle n’arrive que si la tâche vous est assignée ou si vous la suivez. Dans **Options** vous pouvez désactiver ces notifications, choisir les types ou changer le son ; le choix d’un son joue un aperçu.
 
 Un clic sur la notification bureau ouvre le projet et le détail de la tâche, y compris depuis Accueil.
 
@@ -170,7 +176,9 @@ Si vous changez l’heure d’une tâche déjà notifiée, le rappel peut reveni
 | Touche | Action |
 |--------|--------|
 | `C` | Nouvelle tâche (première étape) |
-| `Esc` | Désélectionner / fermer |
+| `Esc` | Fermer la vue agrandie, le détail ou l’agenda |
+| `←` `→` | Vue agrandie : étape précédente ou suivante |
+| `↑` `↓` | Vue agrandie : tâche précédente ou suivante |
 | `1`–`5` | Changer de vue |
 | `Ctrl+K` | Chercher une tâche, une vue ou une action |
 | `Ctrl+Z` | Annuler un changement de tâches sur le tableau |

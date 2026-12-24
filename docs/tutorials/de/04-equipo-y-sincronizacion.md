@@ -25,7 +25,7 @@
 
 [imagen]
 
-4. Offene **Zugriffsanfragen** erscheinen im Teilen-Panel und auf der Projektkarte unter Start (Zähler).
+4. Offene **Zugriffsanfragen** erscheinen im Teilen-Panel und auf der Projektkarte unter Start (Zähler). Dort werden sie angenommen oder abgelehnt.
 
 ---
 
@@ -51,7 +51,7 @@ Fehlen Dateien auf diesem PC, kann die Startkarte **ausstehende Dateien** mit Do
 
 ## Projekt verlassen
 
-In den Teilen-Optionen: **Projekt verlassen** (löscht das Projekt nicht auf dem PC der zentralen Administration).
+In den Projekteigenschaften (Startpanel oder Zahnrad): **Projekt verlassen** (löscht das Projekt nicht auf dem PC der zentralen Administration).
 
 [imagen]
 

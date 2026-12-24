@@ -25,7 +25,7 @@
 
 [imagen]
 
-4. Pending **access requests** appear in the share panel and on the project card on Home (counter).
+4. Pending **access requests** appear in the share panel and on the project card on Home (counter). Accept or reject them there.
 
 ---
 
@@ -51,7 +51,7 @@ If files are missing on this PC, the Home card may show **pending files** with a
 
 ## Leave the project
 
-From share options: **Leave project** (does not delete the project on the central admin’s PC).
+In project properties (Home panel or gear): **Leave project** (does not delete the project on the central admin’s PC).
 
 [imagen]
 

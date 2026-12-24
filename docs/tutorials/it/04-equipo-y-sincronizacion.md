@@ -25,7 +25,7 @@
 
 [imagen]
 
-4. Le **richieste di accesso** in sospeso appaiono nel pannello di condivisione e sulla scheda del progetto in Inizio (contatore).
+4. Le **richieste di accesso** in sospeso appaiono nel pannello di condivisione e sulla scheda del progetto in Inizio (contatore). Lì si accettano o si rifiutano.
 
 ---
 
@@ -51,7 +51,7 @@ Se mancano file su questo PC, la scheda Inizio può mostrare **file in sospeso**
 
 ## Uscire dal progetto
 
-Dalle opzioni di condivisione: **Esci dal progetto** (non elimina il progetto sul PC del centrale).
+Nelle proprietà del progetto (pannello Inizio o ingranaggio): **Esci dal progetto** (non elimina il progetto sul PC del centrale).
 
 [imagen]
 

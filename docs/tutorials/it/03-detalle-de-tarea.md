@@ -9,7 +9,11 @@
 ## Aprire il dettaglio
 
 - **Un clic** su una scheda: pannello dettaglio a destra.
-- Da **Elenco**: clic sulla riga.
+- **Secondo clic** sulla stessa attività: massimizza il dettaglio. Sulla bacheca vale anche il doppio clic.
+- Da **Elenco**: un clic apre il dettaglio; un altro lo massimizza.
+- Nell’**agenda del giorno**: un clic massimizza l’attività.
+- Clic fuori o `Esc` chiude la vista massimizzata. Clic al centro, senza attività, o `Esc` di nuovo chiude il dettaglio laterale.
+- Nella vista massimizzata, `←` `→` cambiano fase e `↑` `↓` attività.
 - Un avviso della campana o di Windows apre il dettaglio ingrandito.
 
 [imagen]
@@ -30,7 +34,8 @@
 | Data di inizio | Inizio; la roadmap la usa per la barra |
 | Data di scadenza | Scadenza; il calendario dipinge questo giorno |
 | Ora di consegna | Promemoria a quell’ora, non solo nel giorno |
-| Ripeti | Ogni giorno, ogni settimana, giorni precisi o date precise |
+| Durata | Blocco di lavoro nell’agenda del giorno |
+| Ripeti | Ogni giorno, ogni settimana, ogni mese, giorni o date precise, o personalizzata |
 | Traguardo | Pianificazione sulla roadmap |
 
 La data di scadenza non può precedere la data di inizio.

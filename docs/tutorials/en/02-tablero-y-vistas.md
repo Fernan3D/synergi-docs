@@ -33,6 +33,7 @@ Columns come from the project template. The admin can adjust them in **Project o
 3. Sort by column, priority, assignee, date, or a custom field.
 4. Turn on filters in the sidebar. **+ Filter** includes overdue, today, this week, and no date.
 5. Select several rows → bulk action bar (move, assign, priority, archive).
+6. One click on the row opens the detail; another click maximizes it. Click outside or `Esc` closes the maximized view; `Esc` again closes the detail.
 
 [imagen]
 
@@ -54,7 +55,7 @@ Columns come from the project template. The admin can adjust them in **Project o
 1. Set a **due date** (and time, if needed) in the detail. The calendar paints the task on that day.
 2. Switch **Month** and **Week**. In week view, tasks sit at their hour and a red line marks now.
 3. **Go to today** returns to the current month or week. **Today’s agenda** opens only today’s tasks.
-4. Click a day: hourly agenda. Click a slot: new task at that hour. Click outside to close the agenda.
+4. Click a day: hourly agenda. Click a slot: new task at that hour. Click a task: maximized detail. Click outside or `Esc` returns to the agenda; `Esc` again closes the day.
 5. Drag a task to another day, another hour, or **No date** (list under the calendar).
 6. If you switch from Month to Week, you see the current week when you are in today’s month; otherwise the first week of the month you were viewing.
 

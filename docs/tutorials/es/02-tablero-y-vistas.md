@@ -33,6 +33,7 @@ Las columnas vienen de la plantilla del proyecto. El administrador puede ajustar
 3. Ordena por columna, prioridad, asignación, fecha o un campo personalizado.
 4. Activa filtros en la barra lateral. **+ Filtro** incluye caducadas, hoy, esta semana y sin fecha.
 5. Marca varias filas → barra de acciones en lote (mover, asignar, prioridad, archivar).
+6. Un clic en la fila abre el detalle; otro clic lo maximiza. Clic fuera o `Esc` cierra el maximizado; `Esc` otra vez cierra el detalle.
 
 [imagen]
 
@@ -54,7 +55,7 @@ Las columnas vienen de la plantilla del proyecto. El administrador puede ajustar
 1. Asigna **fecha límite** (y hora, si hace falta) en el detalle. El calendario pinta la tarea en ese día.
 2. Alterna **Mes** y **Semana**. En semana, las tareas se colocan a la altura de su hora y una línea roja marca ahora.
 3. **Ir a hoy** vuelve al mes o a la semana actual. **Agenda hoy** abre solo las tareas de hoy.
-4. Clic en un día: agenda por horas. Clic en un tramo: nueva tarea a esa hora. Clic fuera cierra la agenda.
+4. Clic en un día: agenda por horas. Clic en un tramo: nueva tarea a esa hora. Clic en una tarea: detalle maximizado. Clic fuera o `Esc` vuelve a la agenda; `Esc` otra vez cierra el día.
 5. Arrastra una tarea a otro día, a otra hora o a **Sin fecha** (lista debajo del calendario).
 6. Si pasas de Mes a Semana, verás la semana actual cuando estás en el mes de hoy; si no, la primera semana del mes que mirabas.
 

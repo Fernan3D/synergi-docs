@@ -9,7 +9,11 @@
 ## Open the detail
 
 - **One click** on a card: detail panel on the right.
-- From **List**: click the row.
+- **Second click** on the same task: maximizes the detail. On the board, double-click also works.
+- From **List**: one click opens the detail; another maximizes it.
+- In the **day agenda**: one click maximizes the task.
+- Click outside or `Esc` closes the maximized view. Click the center, with no task, or `Esc` again closes the side detail.
+- In the maximized view, `←` `→` change stage and `↑` `↓` change task.
 - A bell or Windows notification opens the expanded detail.
 
 [imagen]
@@ -30,7 +34,8 @@
 | Start date | Beginning; the roadmap uses it for the bar |
 | Due date | Deadline; the calendar paints this day |
 | Due time | Reminder at that hour, not only on the day |
-| Repeat | Daily, weekly, specific weekdays, or specific dates |
+| Duration | Work block on the day agenda |
+| Repeat | Daily, weekly, monthly, specific weekdays or dates, or custom |
 | Milestone | Planning on the roadmap |
 
 The due date cannot be earlier than the start date.

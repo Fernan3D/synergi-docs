@@ -9,7 +9,11 @@
 ## Abrir o detalhe
 
 - **Um clique** num cartão: painel de detalhe à direita.
-- A partir de **Lista**: clique na linha.
+- **Segundo clique** na mesma tarefa: maximiza o detalhe. No quadro também vale o duplo clique.
+- A partir de **Lista**: um clique abre o detalhe; outro maximiza.
+- Na **agenda do dia**: um clique maximiza a tarefa.
+- Clique fora ou `Esc` fecha o maximizado. Clique no centro, sem tarefa, ou `Esc` outra vez fecha o detalhe lateral.
+- Na vista maximizada, `←` `→` mudam de etapa e `↑` `↓` de tarefa.
 - Um aviso da campainha ou do Windows abre o detalhe ampliado.
 
 [imagen]
@@ -30,7 +34,8 @@
 | Data de início | Começo; o roadmap usa-a para a barra |
 | Data limite | Vencimento; o calendário pinta este dia |
 | Hora de entrega | Lembrete a essa hora, não só no dia |
-| Repetir | Todos os dias, todas as semanas, dias concretos ou datas concretas |
+| Duração | Bloco de trabalho na agenda do dia |
+| Repetir | Todos os dias, todas as semanas, todos os meses, dias ou datas concretas, ou personalizada |
 | Marco | Planeamento no roadmap |
 
 A data limite não pode ser anterior à de início.

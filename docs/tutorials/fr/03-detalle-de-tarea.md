@@ -9,7 +9,11 @@
 ## Ouvrir le détail
 
 - **Un clic** sur une carte : panneau de détail à droite.
-- Depuis **Liste** : clic sur la ligne.
+- **Second clic** sur la même tâche : agrandit le détail. Sur le tableau, le double-clic fonctionne aussi.
+- Depuis **Liste** : un clic ouvre le détail ; un autre l’agrandit.
+- Dans l’**agenda du jour** : un clic agrandit la tâche.
+- Clic à l’extérieur ou `Esc` ferme la vue agrandie. Clic au centre, sans tâche, ou `Esc` encore ferme le détail latéral.
+- En vue agrandie, `←` `→` changent d’étape et `↑` `↓` de tâche.
 - Une notification de la cloche ou de Windows ouvre le détail agrandi.
 
 [imagen]
@@ -30,7 +34,8 @@
 | Date de début | Début ; le roadmap l’utilise pour la barre |
 | Date limite | Échéance ; le calendrier peint ce jour |
 | Heure de livraison | Rappel à cette heure, pas seulement le jour |
-| Répéter | Chaque jour, chaque semaine, jours précis ou dates précises |
+| Durée | Bloc de travail dans l’agenda du jour |
+| Répéter | Chaque jour, chaque semaine, chaque mois, jours ou dates précises, ou personnalisée |
 | Jalon | Planification sur le roadmap |
 
 La date limite ne peut pas précéder la date de début.

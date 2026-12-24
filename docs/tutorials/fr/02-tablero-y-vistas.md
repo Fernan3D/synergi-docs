@@ -33,6 +33,7 @@ Les colonnes viennent du modèle du projet. L’administrateur peut les ajuster 
 3. Triez par colonne, priorité, assignation, date ou champ personnalisé.
 4. Activez les filtres dans la barre latérale. **+ Filtre** inclut en retard, aujourd’hui, cette semaine et sans date.
 5. Cochez plusieurs lignes → barre d’actions en lot (déplacer, assigner, priorité, archiver).
+6. Un clic sur la ligne ouvre le détail ; un autre clic l’agrandit. Clic à l’extérieur ou `Esc` ferme la vue agrandie ; `Esc` encore ferme le détail.
 
 [imagen]
 
@@ -54,7 +55,7 @@ Les colonnes viennent du modèle du projet. L’administrateur peut les ajuster 
 1. Assignez une **date limite** (et une heure si besoin) dans le détail. Le calendrier place la tâche ce jour-là.
 2. Alternez **Mois** et **Semaine**. En semaine, les tâches se placent à la hauteur de leur heure et une ligne rouge marque maintenant.
 3. **Aller à aujourd’hui** revient au mois ou à la semaine en cours. **Agenda du jour** ouvre seulement les tâches d’aujourd’hui.
-4. Clic sur un jour : agenda horaire. Clic sur une tranche : nouvelle tâche à cette heure. Clic à l’extérieur ferme l’agenda.
+4. Clic sur un jour : agenda horaire. Clic sur une tranche : nouvelle tâche à cette heure. Clic sur une tâche : détail agrandi. Clic à l’extérieur ou `Esc` revient à l’agenda ; `Esc` encore ferme le jour.
 5. Glissez une tâche vers un autre jour, une autre heure ou **Sans date** (liste sous le calendrier).
 6. Si vous passez de Mois à Semaine, vous voyez la semaine actuelle lorsque vous êtes dans le mois d’aujourd’hui ; sinon la première semaine du mois affiché.
 
