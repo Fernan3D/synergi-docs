@@ -206,3 +206,10 @@ Versão instalada: em Início, no fundo do menu lateral (`Synergi x.x.x`).
 ---
 
 *Documentação de utilizador do Synergi. Atualiza-se com cada versão.*
+
+
+## Modelos de cartões e importação
+
+Em **Opções do projeto → Modelos de cartões**, selecione um cartão, dê um nome ao modelo e salve. Use **Usar modelo** na coluna de destino. Os campos são copiados e os itens da lista são desmarcados. Os modelos ficam neste computador, por projeto.
+
+Em **Opções do projeto → Importar cartões**, o administrador central escolhe um CSV com cabeçalhos ou um JSON de quadro do Trello. Associe os campos e etapas, confira a prévia e adicione os cartões. O JSON inclui etiquetas e listas de verificação. Comentários, anexos e cartões arquivados do Trello ficam de fora.

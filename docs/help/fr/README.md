@@ -206,3 +206,10 @@ Version installée : sur Accueil, en bas du menu latéral (`Synergi x.x.x`).
 ---
 
 *Documentation utilisateur de Synergi. Mise à jour à chaque version.*
+
+
+## Modèles de cartes et importation
+
+Dans **Options du projet → Modèles de cartes**, sélectionnez une carte, nommez le modèle et enregistrez-le. Choisissez **Utiliser un modèle** dans la colonne de destination. Les champs sont copiés et les cases sont décochées. Les modèles sont stockés par projet sur cet ordinateur.
+
+Dans **Options du projet → Importer des cartes**, choisissez un CSV avec en-têtes ou le JSON d’un tableau Trello. L’administrateur central peut associer les champs et les colonnes, vérifier l’aperçu et ajouter les cartes. Le JSON reprend les listes de contrôle et les étiquettes. Les commentaires, pièces jointes et cartes Trello archivées sont exclus.

@@ -206,3 +206,10 @@ Installierte Version: unter Start, unten in der Seitenleiste (`Synergi x.x.x`).
 ---
 
 *Nutzerdokumentation von Synergi. Wird mit jeder Version aktualisiert.*
+
+
+## Kartenvorlagen und Import
+
+Wählen Sie unter **Projektoptionen → Kartenvorlagen** eine Karte aus, benennen Sie die Vorlage und speichern Sie sie. Wählen Sie **Vorlage verwenden** in der Zielspalte. Felder werden übernommen und Checklisten zurückgesetzt. Vorlagen bleiben je Projekt auf diesem Computer.
+
+Die zentrale Administration kann über **Projektoptionen → Karten importieren** CSV-Dateien mit Kopfzeile oder Trello-Board-JSON auswählen. Ordnen Sie Felder und Spalten zu, prüfen Sie die Vorschau und fügen Sie die Karten hinzu. Trello-JSON übernimmt Checklisten und Labels. Kommentare, Anhänge und archivierte Trello-Karten sind ausgeschlossen.

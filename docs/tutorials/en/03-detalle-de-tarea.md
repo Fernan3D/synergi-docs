@@ -96,3 +96,9 @@ When you complete a repeating task, the next one is created with the date shifte
 ## Next step
 
 → [Tutorial 4 — Team and sync](./04-equipo-y-sincronizacion.md)
+
+
+## Card templates and importing
+
+1. Open **Project options → Card templates**. Select a card, name the template and click **Save**. Choose **Use template** in a board column to create a card with the same fields and unchecked checklist items. Templates are stored per project on this computer.
+2. The central administrator can open **Project options → Import cards** and choose a CSV with headers or a Trello board JSON file. Map CSV fields and source stages to columns. Review the preview and click **Add cards**. Trello JSON supports labels and checklists. Comments, attachments and archived Trello cards are outside the import.

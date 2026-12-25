@@ -96,3 +96,9 @@ Wenn Sie eine wiederkehrende Aufgabe abschließen, entsteht die nächste mit ver
 ## Nächster Schritt
 
 → [Tutorial 4 — Team und Synchronisation](./04-equipo-y-sincronizacion.md)
+
+
+## Kartenvorlagen und Import
+
+1. Wählen Sie unter **Projektoptionen → Kartenvorlagen** eine Karte aus, benennen Sie die Vorlage und speichern Sie sie. Wählen Sie **Vorlage verwenden** in der Zielspalte. Felder werden übernommen und Checklisten zurückgesetzt. Vorlagen bleiben je Projekt auf diesem Computer.
+2. Die zentrale Administration kann über **Projektoptionen → Karten importieren** CSV-Dateien mit Kopfzeile oder Trello-Board-JSON auswählen. Ordnen Sie Felder und Spalten zu, prüfen Sie die Vorschau und fügen Sie die Karten hinzu. Trello-JSON übernimmt Checklisten und Labels. Kommentare, Anhänge und archivierte Trello-Karten sind ausgeschlossen.

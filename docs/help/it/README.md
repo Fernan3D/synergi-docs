@@ -206,3 +206,10 @@ Versione installata: in Inizio, in fondo al menu laterale (`Synergi x.x.x`).
 ---
 
 *Documentazione utente di Synergi. Si aggiorna a ogni versione.*
+
+
+## Modelli di scheda e importazione
+
+In **Opzioni progetto → Modelli di scheda**, seleziona una scheda, assegna un nome al modello e salvalo. Scegli **Usa modello** nella colonna di destinazione. I campi vengono copiati e le voci delle liste deselezionate. I modelli restano su questo computer per progetto.
+
+In **Opzioni progetto → Importa schede**, l’amministratore centrale può scegliere un CSV con intestazioni o un JSON di una bacheca Trello. Abbina campi e colonne, verifica l’anteprima e aggiungi le schede. Il JSON include liste di controllo ed etichette. Commenti, allegati e schede Trello archiviate sono esclusi.

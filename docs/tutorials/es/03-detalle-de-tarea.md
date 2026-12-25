@@ -96,3 +96,9 @@ Al completar una tarea que se repite, nace la siguiente con la fecha desplazada.
 ## Siguiente paso
 
 → [Tutorial 4 — Equipo y sincronización](./04-equipo-y-sincronizacion.md)
+
+
+## Plantillas de tarjetas e importación
+
+1. En **Opciones del proyecto → Plantillas de tarjetas**, selecciona una tarjeta, nombra la plantilla y pulsa **Guardar**. Desde **Usar plantilla**, en una columna, crea una tarjeta con los mismos campos y la lista de verificación sin marcar. Las plantillas son locales al equipo y al proyecto.
+2. En **Opciones del proyecto → Importar tarjetas**, el administrador central puede elegir un CSV con encabezados o un JSON de tablero de Trello. Asigna los campos del CSV y las etapas a columnas. Revisa la vista previa y pulsa **Agregar tarjetas**. El JSON admite etiquetas y listas de verificación. Quedan fuera los comentarios, los adjuntos y las tarjetas archivadas de Trello.

@@ -96,3 +96,9 @@ Ao concluir uma tarefa que se repete, nasce a seguinte com a data deslocada.
 ## Passo seguinte
 
 → [Tutorial 4 — Equipa e sincronização](./04-equipo-y-sincronizacion.md)
+
+
+## Modelos de cartões e importação
+
+1. Em **Opções do projeto → Modelos de cartões**, selecione um cartão, dê um nome ao modelo e salve. Use **Usar modelo** na coluna de destino. Os campos são copiados e os itens da lista são desmarcados. Os modelos ficam neste computador, por projeto.
+2. Em **Opções do projeto → Importar cartões**, o administrador central escolhe um CSV com cabeçalhos ou um JSON de quadro do Trello. Associe os campos e etapas, confira a prévia e adicione os cartões. O JSON inclui etiquetas e listas de verificação. Comentários, anexos e cartões arquivados do Trello ficam de fora.

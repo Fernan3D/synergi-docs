@@ -206,3 +206,10 @@ Versión instalada: en Inicio, al pie del menú lateral (`Synergi x.x.x`).
 ---
 
 *Documentación de usuario de Synergi. Se actualiza con cada versión.*
+
+
+## Plantillas de tarjetas e importación
+
+En **Opciones del proyecto → Plantillas de tarjetas**, selecciona una tarjeta, nombra la plantilla y pulsa **Guardar**. Desde **Usar plantilla**, en una columna, crea una tarjeta con los mismos campos y la lista de verificación sin marcar. Las plantillas son locales al equipo y al proyecto.
+
+En **Opciones del proyecto → Importar tarjetas**, el administrador central puede elegir un CSV con encabezados o un JSON de tablero de Trello. Asigna los campos del CSV y las etapas a columnas. Revisa la vista previa y pulsa **Agregar tarjetas**. El JSON admite etiquetas y listas de verificación. Quedan fuera los comentarios, los adjuntos y las tarjetas archivadas de Trello.

@@ -96,3 +96,9 @@ Quand vous terminez une tâche qui se répète, la suivante naît avec la date d
 ## Étape suivante
 
 → [Tutoriel 4 — Équipe et synchronisation](./04-equipo-y-sincronizacion.md)
+
+
+## Modèles de cartes et importation
+
+1. Dans **Options du projet → Modèles de cartes**, sélectionnez une carte, nommez le modèle et enregistrez-le. Choisissez **Utiliser un modèle** dans la colonne de destination. Les champs sont copiés et les cases sont décochées. Les modèles sont stockés par projet sur cet ordinateur.
+2. Dans **Options du projet → Importer des cartes**, choisissez un CSV avec en-têtes ou le JSON d’un tableau Trello. L’administrateur central peut associer les champs et les colonnes, vérifier l’aperçu et ajouter les cartes. Le JSON reprend les listes de contrôle et les étiquettes. Les commentaires, pièces jointes et cartes Trello archivées sont exclus.
